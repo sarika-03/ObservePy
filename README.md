@@ -28,3 +28,9 @@ _italic_
 ```python
 print("Hello")
 ```
+
+
+| Name | Age |
+|------|----|
+| Ram | 20 |
+| Shyam | 22 |
