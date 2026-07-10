@@ -34,3 +34,7 @@ print("Hello")
 |------|----|
 | Ram | 20 |
 | Shyam | 22 |
+
+| Name | Age |
+|------|-----|
+|sarika|mayank|
