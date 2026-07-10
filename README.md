@@ -26,5 +26,5 @@ _italic_
 `print("hello")`
 
 ```python
-print("hello")
+print("Hello")
 ```
